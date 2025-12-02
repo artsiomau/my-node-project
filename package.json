@@ -1,0 +1,15 @@
+{
+  "name": "my-node-project",
+  "version": "1.0.0",
+  "description": "Учебный проект для практики npm и Git",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
