@@ -1,7 +1,7 @@
 {
   "name": "my-node-project",
   "version": "1.0.0",
-  "description": "Учебный проект для практики npm и Git",
+  "description": "OTUS homework: node, npm, git, GitHub, pull request",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -9,7 +9,7 @@
     "test": "echo \"No tests yet\" && exit 0"
   },
   "keywords": [],
-  "author": "",
+  "author": "Sergey Artsiomau",
   "license": "ISC",
   "type": "commonjs"
 }
